@@ -5,7 +5,7 @@ from rdflib import Graph, Literal, Namespace, RDF, URIRef, XSD
 from pyshacl import validate
 
 ROOT = Path(__file__).resolve().parents[1]
-E = Namespace("https://raw.githubusercontent.com/ITUAV/edso/main/ontology/edso.ttl#")
+E = Namespace("https://raw.githubusercontent.com/VISDUX/edso/main/ontology/edso.ttl#")
 X = Namespace("https://example.org/edso/")
 P = Namespace("http://www.w3.org/ns/prov#")
 D = Namespace("http://purl.org/dc/terms/")
