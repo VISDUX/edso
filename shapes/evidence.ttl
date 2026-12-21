@@ -1,4 +1,4 @@
-@prefix edso: <https://raw.githubusercontent.com/ITUAV/edso/main/ontology/edso.ttl#> .
+@prefix edso: <https://raw.githubusercontent.com/VISDUX/edso/main/ontology/edso.ttl#> .
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix prov: <http://www.w3.org/ns/prov#> .
 @prefix odrl: <http://www.w3.org/ns/odrl/2/> .
@@ -28,7 +28,7 @@ edso:LocalContributionShape a sh:NodeShape ;
     sh:property [ sh:path prov:wasAssociatedWith ; sh:minCount 1 ; sh:maxCount 1 ; sh:class prov:Agent ; sh:nodeKind sh:IRI ] ;
     sh:property [ sh:path prov:startedAtTime ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:dateTime ] ;
     sh:sparql [ sh:message "The executed contribution needs a matching prior permit, dataset policy, action, requester and explicit permission."@en ;
-        sh:select """PREFIX edso: <https://raw.githubusercontent.com/ITUAV/edso/main/ontology/edso.ttl#>
+        sh:select """PREFIX edso: <https://raw.githubusercontent.com/VISDUX/edso/main/ontology/edso.ttl#>
 PREFIX prov: <http://www.w3.org/ns/prov#>
 PREFIX odrl: <http://www.w3.org/ns/odrl/2/>
 PREFIX dct: <http://purl.org/dc/terms/>
@@ -51,7 +51,7 @@ edso:FederatedTrainingRoundShape a sh:NodeShape ;
     sh:property [ sh:path edso:update ; sh:minCount 1 ; sh:nodeKind sh:IRI ; sh:node [ sh:property [ sh:path prov:wasGeneratedBy ; sh:minCount 1 ; sh:maxCount 1 ; sh:class edso:LocalContribution ] ] ] ;
     sh:property [ sh:path edso:privacyAccount ; sh:class edso:PrivacyAccount ; sh:nodeKind sh:IRI ] ;
     sh:sparql [ sh:message "A privacy statement attached to a round must cover that round."@en ;
-        sh:select """PREFIX edso: <https://raw.githubusercontent.com/ITUAV/edso/main/ontology/edso.ttl#>
+        sh:select """PREFIX edso: <https://raw.githubusercontent.com/VISDUX/edso/main/ontology/edso.ttl#>
 SELECT $this WHERE {
   $this edso:privacyAccount ?report .
   FILTER NOT EXISTS { ?report edso:accountScope $this }
@@ -107,7 +107,7 @@ edso:EvidenceBundleShape a sh:NodeShape ;
     sh:property [ sh:path prov:wasAttributedTo ; sh:minCount 1 ; sh:maxCount 1 ; sh:class prov:Agent ; sh:nodeKind sh:IRI ] ;
     sh:property [ sh:path prov:hadMember ; sh:minCount 1 ; sh:nodeKind sh:IRI ] ;
     sh:sparql [ sh:message "A score cited by a release-specific bundle must evaluate that release."@en ;
-        sh:select """PREFIX edso: <https://raw.githubusercontent.com/ITUAV/edso/main/ontology/edso.ttl#>
+        sh:select """PREFIX edso: <https://raw.githubusercontent.com/VISDUX/edso/main/ontology/edso.ttl#>
 PREFIX prov: <http://www.w3.org/ns/prov#>
 SELECT $this WHERE {
   $this edso:evidenceFor ?model ; prov:hadMember ?score .
