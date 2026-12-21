@@ -1,4 +1,4 @@
-@prefix edso: <https://raw.githubusercontent.com/ITUAV/edso/main/ontology/edso.ttl#> .
+@prefix edso: <https://raw.githubusercontent.com/VISDUX/edso/main/ontology/edso.ttl#> .
 @prefix ex: <https://example.org/edso/> .
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix prov: <http://www.w3.org/ns/prov#> .
