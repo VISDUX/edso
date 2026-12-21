@@ -1,4 +1,4 @@
-PREFIX edso: <https://raw.githubusercontent.com/ITUAV/edso/main/ontology/edso.ttl#>
+PREFIX edso: <https://raw.githubusercontent.com/VISDUX/edso/main/ontology/edso.ttl#>
 PREFIX prov: <http://www.w3.org/ns/prov#>
 PREFIX dqv: <http://www.w3.org/ns/dqv#>
 PREFIX attr: <http://purl.org/linked-data/sdmx/2009/attribute#>
